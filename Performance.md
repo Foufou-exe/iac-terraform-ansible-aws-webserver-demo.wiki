@@ -57,7 +57,6 @@ curl -o /dev/null -s -w "Connect: %{time_connect}s\nTTFB: %{time_starttransfer}s
 
 ### ⚡ Instance EC2 Optimisée
 ```hcl
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\terraform\performance-optimized.tf
 # High-performance instance configuration
 resource "aws_instance" "optimized_web" {
   ami           = data.aws_ami.main.id
@@ -97,7 +96,6 @@ resource "aws_placement_group" "cluster" {
 
 ### 🔧 Script d'Optimisation Système
 ```bash
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\scripts\performance-init.sh
 #!/bin/bash
 # System performance optimization script
 
@@ -136,7 +134,6 @@ systemctl disable ModemManager.service
 
 ### ⚡ Configuration Apache Performance
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\roles\apache-performance\tasks\main.yml
 ---
 - name: Install Apache performance modules
   apache2_module:
@@ -170,7 +167,6 @@ systemctl disable ModemManager.service
 
 ### 🔧 Template Apache Performance
 ```apache
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\roles\apache-performance\templates\performance.conf.j2
 # Apache Performance Configuration
 
 # Compression
@@ -223,7 +219,6 @@ MaxRequestWorkers {{ ansible_processor_vcpus * 50 }}
 
 ### 🔍 Monitoring Avancé avec Ansible
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\playbooks\performance-monitoring.yml
 ---
 - name: Setup performance monitoring
   hosts: all
@@ -262,7 +257,6 @@ MaxRequestWorkers {{ ansible_processor_vcpus * 50 }}
 
 ### 📈 Dashboard Performance
 ```bash
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\scripts\performance-dashboard.sh
 #!/bin/bash
 # Real-time performance dashboard
 
@@ -308,7 +302,6 @@ done
 
 ### 🌐 Configuration Réseau Optimisée
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\roles\network-optimization\tasks\main.yml
 ---
 - name: Optimize network settings
   sysctl:
@@ -341,7 +334,6 @@ done
 
 ### 💿 Configuration Disque Performance
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\roles\storage-optimization\tasks\main.yml
 ---
 - name: Install storage optimization tools
   package:
@@ -387,7 +379,6 @@ done
 
 ### 🧪 Script de Test de Charge
 ```bash
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\scripts\load-test.sh
 #!/bin/bash
 # Load testing script using various tools
 
