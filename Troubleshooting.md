@@ -585,7 +585,7 @@ terraform apply -replace=aws_key_pair.main
 
 ---
 
-**📞 Besoin d'aide ?** Ouvrez une [issue GitHub](https://github.com/your-repo/issues) avec :
+**📞 Besoin d'aide ?** Ouvrez une [issue GitHub](https://github.com/Foufou-exe/iac-terraform-ansible-aws-webserver-demo/issues) avec :
 
 - Version de Terraform (`terraform version`)
 - Logs d'erreur complets
