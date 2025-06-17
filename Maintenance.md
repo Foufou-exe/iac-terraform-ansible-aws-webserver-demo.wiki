@@ -28,7 +28,6 @@ Guide complet pour maintenir votre infrastructure AWS en bon état de fonctionne
 ### 🔍 Script de Monitoring Système
 
 ```bash
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\scripts\system-monitor.sh
 #!/bin/bash
 # System monitoring script
 
@@ -102,7 +101,6 @@ log_message "=== System check completed ==="
 ### 📈 Dashboard de Monitoring avec Ansible
 
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\playbooks\monitoring.yml
 ---
 - name: Deploy monitoring dashboard
   hosts: ansible-tm
@@ -156,7 +154,6 @@ log_message "=== System check completed ==="
 ### 📦 Mise à Jour Automatique des Packages
 
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\playbooks\updates.yml
 ---
 - name: Automated system updates
   hosts: all
@@ -246,7 +243,6 @@ log_message "=== System check completed ==="
 ### 🧹 Nettoyage Automatique
 
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\playbooks\cleanup.yml
 ---
 - name: System cleanup and optimization
   hosts: all
@@ -320,7 +316,6 @@ log_message "=== System check completed ==="
 ### 💾 Script de Sauvegarde Complet
 
 ```bash
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\scripts\backup-complete.sh
 #!/bin/bash
 # Complete backup script with versioning and encryption
 
@@ -428,7 +423,6 @@ log "=== Backup process completed ==="
 ### 🔄 Playbook de Restauration
 
 ```yaml
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\ansible\playbooks\restore.yml
 ---
 - name: System restoration from backup
   hosts: all
@@ -519,7 +513,6 @@ log "=== Backup process completed ==="
 ### 📈 Script de Rapport Hebdomadaire
 
 ```bash
-# filepath: c:\Users\thiba\Documents\Environnement_dev\aws-deploy\scripts\weekly-report.sh
 #!/bin/bash
 # Weekly maintenance report generator
 
