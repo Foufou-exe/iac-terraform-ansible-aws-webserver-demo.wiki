@@ -36,9 +36,9 @@
 
 ### 🔗 Liens Rapides
 
-- [📁 Repository](https://github.com/your-repo)
-- [🐛 Issues](https://github.com/your-repo/issues)
-- [💬 Discussions](https://github.com/your-repo/discussions)
+- [📁 Repository](https://github.com/Foufou-exe/iac-terraform-ansible-aws-webserver-demo)
+- [🐛 Issues](https://github.com/Foufou-exe/iac-terraform-ansible-aws-webserver-demo/issues)
+- [💬 Discussions](https://github.com/Foufou-exe/iac-terraform-ansible-aws-webserver-demo/discussions)
 
 ### 📈 Status
 
