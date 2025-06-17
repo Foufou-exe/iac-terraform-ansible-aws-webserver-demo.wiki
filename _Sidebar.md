@@ -43,4 +43,4 @@
 ### 📈 Status
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-2025.06.17-blue)
